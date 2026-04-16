@@ -1,0 +1,5 @@
+wabdd
+whatsapp-chat-exporter
+openai
+supabase
+python-dotenv
